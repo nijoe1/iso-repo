@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.4.3](https://github.com/hugomrdias/iso-repo/compare/iso-ucan-v0.4.2...iso-ucan-v0.4.3) (2026-04-10)
+
+
+### Bug Fixes
+
+* refine TypeScript error handling and update test cases across multiple packages ([4012b85](https://github.com/hugomrdias/iso-repo/commit/4012b8537370ac86908df4825acf30964393f6e8))
+
 ## [0.4.2](https://github.com/hugomrdias/iso-repo/compare/iso-ucan-v0.4.1...iso-ucan-v0.4.2) (2025-11-12)
 
 
